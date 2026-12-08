@@ -374,6 +374,10 @@ h6 {
 
 .main-hero {
   background: url("../img/hero.jpg") top center;
+  background-image: image-set(
+    url("../img/hero.webp") type("image/webp") 1x,
+    url("../img/hero.jpg") type("image/jpeg") 1x
+  );
 }
 
 .nfpd-info {
