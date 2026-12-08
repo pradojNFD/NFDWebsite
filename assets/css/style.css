@@ -658,6 +658,50 @@ section {
   margin-left: 60px;
 }
 
+#publicResources .content {
+  width: 100%;
+}
+
+#publicResources .public-resources-heading {
+  text-align: center;
+  margin: 0 0 8px;
+}
+
+#publicResources .public-resources-heading h2 {
+  color: #e54b4b;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 10px;
+  text-transform: uppercase;
+}
+
+#publicResources .public-resources-heading p {
+  color: #444444;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+}
+
+#publicResources .public-announcement {
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+#publicResources .public-announcement:first-child {
+  margin-top: 24px;
+}
+
+@media (max-width: 575px) {
+  #publicResources .public-resources-heading h2 {
+    font-size: 28px;
+  }
+
+  #publicResources .public-resources-heading p {
+    font-size: 16px;
+  }
+}
+
 .about .image {
   background-position: center center;
   background-repeat: no-repeat;
